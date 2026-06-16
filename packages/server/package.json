@@ -1,0 +1,24 @@
+{
+  "name": "@sketchpad/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "sketchpad": "./dist/index.js",
+    "pi-sketchpad": "./dist/index.js",
+    "sketchpad-server": "./dist/index.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsx watch src/index.ts --no-open",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@sketchpad/storage": "workspace:*"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-types/
+.turbo/
+coverage/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+.pi/sketches/
